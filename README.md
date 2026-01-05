@@ -1,2 +1,34 @@
-# SterlingWeeb.aboutme.io
-A practice site for my website building skills.
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="utf-8">
+        <title>Project: Blog</title>
+    </head>
+    <body>
+        <style>
+        body {font-size: 11px;}
+        
+       .First_Post_1226 {font-size: 20px;}
+             .big {font-size: 1.5em;}
+            .bigger {font-size: 3em;}
+            
+        h6 {font-size: 2em;} 
+        </style>
+        
+        <h1>Sterling's Blog</h1>
+
+        <h3>Contents</h3>
+        <ul>
+            <li>First post!</li>
+        </ul>
+        
+        <h2>First post</h2>
+        <h6>January 2nd 2026</h6>
+        
+        <p id="First_Post_1226">Today is the first post on my blog! woohoo! I'm a beginner when it comes to coding but that won't stop me from trying anyways.
+       </p>
+       <p id="First_Post_1226">
+       From this fourth lesson,<br> I have learned how to style text to the  <em class="big">size</em>, font and color of my liking.
+       </p>
+    </body>
+</html>
